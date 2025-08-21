@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ball Sort Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1> Ball Sort Puzzle</h1>
+  <div class="game">
+    <div class="bottle" ondrop="drop(event)" ondragover="allowDrop(event)">
+      <div class="ball" draggable="true" ondragstart="drag(event)" style="background:red"></div>
+      <div class="ball" draggable="true" ondragstart="drag(event)" style="background:blue"></div>
+    </div>
+
+    <div class="bottle" ondrop="drop(event)" ondragover="allowDrop(event)">
+      <div class="ball" draggable="true" ondragstart="drag(event)" style="background:red"></div>
+      <div class="ball" draggable="true" ondragstart="drag(event)" style="background:green"></div>
+    </div>
+
+    <div class="bottle" ondrop="drop(event)" ondragover="allowDrop(event)">
+      <div class="ball" draggable="true" ondragstart="drag(event)" style="background:blue"></div>
+      <div class="ball" draggable="true" ondragstart="drag(event)" style="background:green"></div>
+    </div>
+
+    <div class="bottle" ondrop="drop(event)" ondragover="allowDrop(event)">
+    </div>
+  </div>
+
+  <div id="message"></div>
+  <script src="script.js"></script>
+</body>
+</html>
